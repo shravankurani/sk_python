@@ -1,0 +1,5 @@
+# \n is a created new line
+#print("hello world \n hello world \n hello world")
+s=(hello world)
+p=(hello ringtone)
+print("s " + "p ")
